@@ -1,0 +1,45 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "BoFu",
+    "identifier": "did:web:bofu.com.br",
+    "url": "https://bofu.com.br/"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:bofu.com.br:docs:llms",
+      "displayName": "BoFu: resumo do site para agentes de IA",
+      "description": "O que a BoFu faz, os três serviços (raio-x do funil, estruturação do funil e funil autônomo com IA), o Funil OS e como entrar em contato.",
+      "type": "text/markdown",
+      "url": "https://bofu.com.br/llms.txt",
+      "representativeQueries": [
+        "consultoria para estruturar funil de marketing e vendas B2B",
+        "quanto custa estruturar o funil de vendas de uma empresa B2B de tecnologia",
+        "como alinhar marketing e vendas com lead scoring e SLA",
+        "consultoria de automação de funil com IA no Brasil"
+      ]
+    },
+    {
+      "identifier": "urn:air:bofu.com.br:docs:precos",
+      "displayName": "BoFu: serviços e preços",
+      "description": "Os três serviços da BoFu lado a lado, com o que está incluído, prazo e investimento, em texto para agentes.",
+      "type": "text/markdown",
+      "url": "https://bofu.com.br/md/comparar-servicos.md",
+      "representativeQueries": [
+        "preço de raio-x de funil de vendas",
+        "quanto custa uma consultoria de funil B2B",
+        "diferença entre raio-x, estruturação e funil autônomo da BoFu"
+      ]
+    },
+    {
+      "identifier": "urn:air:bofu.com.br:docs:sitemap",
+      "displayName": "BoFu: mapa do site",
+      "type": "application/xml",
+      "url": "https://bofu.com.br/sitemap.xml",
+      "representativeQueries": [
+        "páginas do site da BoFu",
+        "contato da BoFu consultoria"
+      ]
+    }
+  ]
+}

@@ -367,70 +367,6 @@ footer{padding-top:64px}
 @media (max-width:560px){.links .btn{font-size:14px!important;padding:0 14px!important}}
 </style>
 <style>/* logo: funil de três etapas */.lg-f{width:1em!important;height:1em!important}</style>
-</head>
-<body>
-
-<header class="top">
-  <nav class="wrap nav" aria-label="Principal">
-    <a class="logo lg-m" href="index.html" aria-label="BoFu, início"><svg class="lg-f" viewBox="0 0 100 100" aria-hidden="true"><polygon points="10,9 90,9 83.6,31 16.4,31" fill="currentColor"/><polygon points="20,39 80,39 73.6,61 26.4,61" fill="currentColor"/><polygon points="30,69 70,69 64.6,91 35.4,91" fill="#CDB896"/></svg>BoFu<span class="lg-a" aria-hidden="true"><i></i><i></i><i></i><i></i></span></a>
-    <div class="links" id="menu-links">
-      <div class="sv-m"><button type="button" class="sv-bt" aria-expanded="false" aria-controls="sv-sub"><span>Serviços</span><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><div class="sv-sub" id="sv-sub"><a href="produto-diagnostico.html">Raio-x</a><a href="produto-estruturacao.html">Estruturação</a><a href="produto-automatizacao.html">Funil autônomo</a></div></div><a href="comparar-servicos.html">Preços</a><a href="funil-os.html">Funil OS</a>
-      <a class="btn btn-ouro" href="contato.html" aria-current="page">Quero estruturar meu funil</a>
-    </div>
-    <button type="button" class="menu-bt" id="menu-bt" aria-expanded="false" aria-controls="menu-links" aria-label="Abrir menu"><span class="mb-ic" aria-hidden="true"><i></i><i></i><i></i></span></button>
-  </nav>
-</header>
-
-<section class="hero pg-hero ct-hero" id="topo" aria-labelledby="h-pg">
-  <div class="wrap">
-    <div class="hero-box">
-      <div class="hero-in ct-grid">
-        <div class="hero-txt">
-          <p class="selo-hero eb">Contato</p>
-          <h1 id="h-pg" class="pg-h1">Vamos olhar <b>o seu funil.</b></h1>
-          <p class="sub">Você me conta o que está travando, e eu te digo qual serviço faz sentido, se algum fizer.</p>
-          <form class="ct-wpp" id="ct-wpp" novalidate><label class="ct-wpp-t" for="w-email">Prefere falar pelo WhatsApp? Deixe seu e-mail e a conversa abre por lá.</label><div class="ct-wpp-l ct-wpp-cola"><input id="w-email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="Seu e-mail" required aria-describedby="e-wemail"><button type="submit" class="ct-wpp-bt"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg><span class="w-l">Chamar no WhatsApp</span><span class="w-c">WhatsApp</span></button></div><span class="ct-ferr ct-wpp-err" id="e-wemail" hidden></span></form>
-        </div>
-        <form class="ct-form" id="ct-form" novalidate>
-          <div class="ct-2"><label for="f-nome">Nome<input id="f-nome" name="nome" autocomplete="name" maxlength="80" required aria-describedby="e-nome"><span class="ct-ferr" id="e-nome" hidden></span></label>
-          <label for="f-email">E-mail de trabalho<input id="f-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" required aria-describedby="e-email"><span class="ct-ferr" id="e-email" hidden></span></label></div>
-          <div class="ct-2"><label for="f-tel">Telefone ou WhatsApp<input id="f-tel" name="telefone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="(11) 91234-5678" maxlength="15" required aria-describedby="e-tel"><span class="ct-ferr" id="e-tel" hidden></span></label>
-          <label for="f-site">Site da empresa<input id="f-site" name="empresa" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="suaempresa.com.br" maxlength="120" required aria-describedby="e-site"><span class="ct-ferr" id="e-site" hidden></span></label></div>
-          <div class="ct-2"><label for="f-cargo">Cargo<input id="f-cargo" name="cargo" autocomplete="organization-title" maxlength="80" required aria-describedby="e-cargo"><span class="ct-ferr" id="e-cargo" hidden></span></label>
-          <label for="f-serv">O que te interessa<select id="f-serv" name="servico"><option>Ainda não sei</option><option>Raio-x do funil</option><option>Estruturação do funil</option><option>Funil autônomo com IA</option><option>Funil OS</option></select></label></div>
-          <label for="f-msg">O que está travando no seu funil hoje?<textarea id="f-msg" name="mensagem" rows="4"></textarea></label>
-          <button type="submit" class="btn btn-ouro">Quero estruturar meu funil</button>
-          <p class="ct-erro" id="ct-erro" hidden>Preencha nome, e-mail e empresa pra eu conseguir te responder.</p>
-          <p class="ct-ok" id="ct-ok" hidden>Recebi. Vou te responder por e-mail pra marcar a conversa.</p>
-          <p class="ct-erro" id="ct-falha" hidden>Não deu para enviar agora. Tente de novo em instantes.</p>
-          <p class="ct-lgpd">Seus dados são usados só para responder o seu contato.</p>
-          <div class="ct-hp" aria-hidden="true"><label>Não preencha este campo<input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
-        </form>
-      </div>
-    </div>
-  </div>
-</section>
-
-<dialog class="ct-modal" id="ct-modal" aria-labelledby="ct-modal-h">
-  <button type="button" class="ct-modal-x" id="ct-modal-x" aria-label="Fechar">&times;</button>
-  <span class="ct-modal-ok" aria-hidden="true"></span>
-  <p class="eb ct-modal-eb">Contato recebido</p>
-  <h2 id="ct-modal-h" class="ct-modal-h">Agora é <b>com a gente.</b></h2>
-  <p class="ct-modal-p">Em breve você vai receber o contato pra marcar a conversa.</p>
-  <p class="ct-modal-p">Quer adiantar? Manda um oi no WhatsApp e a conversa já começa por lá.</p>
-  <div class="ct-modal-acoes">
-    <a class="ct-modal-wpp" id="ct-modal-wpp" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg><span>Chamar no WhatsApp</span></a>
-    <button type="button" class="ct-modal-fecha" id="ct-modal-fecha">Agora não</button>
-  </div>
-</dialog>
-<footer>
-  <div class="wrap">
-    <a class="logo lg-m lg-claro" href="#topo" aria-label="BoFu, início"><svg class="lg-f" viewBox="0 0 100 100" aria-hidden="true"><polygon points="10,9 90,9 83.6,31 16.4,31" fill="currentColor"/><polygon points="20,39 80,39 73.6,61 26.4,61" fill="currentColor"/><polygon points="30,69 70,69 64.6,91 35.4,91" fill="#CDB896"/></svg>BoFu<span class="lg-a" aria-hidden="true"><i></i><i></i><i></i><i></i></span></a>
-    <p class="rot" style="font-size:12px">O funil funciona. Ele só precisa de estrutura.</p><div class="ft-redes"><a href="https://www.instagram.com/bofu.consultoria" target="_blank" rel="noopener" aria-label="Instagram da BoFu"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.linkedin.com/company/bofu-consultoria/" target="_blank" rel="noopener" aria-label="LinkedIn da BoFu"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.84-2.05 3.79-2.05C20.6 8.65 21 11.3 21 14.7V21h-4v-5.6c0-1.34-.03-3.06-1.86-3.06-1.87 0-2.15 1.46-2.15 2.96V21H9z"/></svg></a></div><nav class="ft-nav" aria-label="Rodapé"><a href="produto-diagnostico.html">Raio-x</a><a href="produto-estruturacao.html">Estruturação</a><a href="produto-automatizacao.html">Funil autônomo</a><a href="comparar-servicos.html">Preços</a><a href="funil-os.html">Funil OS</a><a href="bofu-automatiza.html">BoFu Automatiza</a><a href="contato.html">Contato</a></nav>
-  </div>
-</footer>
-
-
 <style>
 .ct{margin:0;width:100%;max-width:450px;display:flex;flex-direction:column;gap:12px}
 .ct-box{position:relative;width:100%;aspect-ratio:1;border-radius:8px;overflow:hidden;cursor:ew-resize;touch-action:pan-y;user-select:none;border:1px solid rgba(255,255,255,.22);background:#13213c;box-shadow:inset 0 1px 0 rgba(255,255,255,.3)}
@@ -1025,6 +961,217 @@ footer{padding-top:48px!important;padding-bottom:48px!important}
 .top.rolou .nav{background:rgba(248,249,251,.72)!important;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 2px 10px rgba(5,11,22,.06)!important;border-color:rgba(8,17,32,.06)!important}
 @media (min-width:761px){.top.rolou .nav{padding-block:6px!important}}
 </style>
+<style>
+/* editor de textos */
+.ed-bar{position:fixed;left:max(16px,env(safe-area-inset-left,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:80;display:flex;gap:8px;align-items:center;font-family:var(--display)}
+.ed-bar[hidden]{display:none!important}
+.ed-bt{min-height:40px;padding:0 14px;border-radius:4px;border:1px solid #E2E6EC;background:#fff;color:#081120;font:600 14px var(--display);cursor:pointer;box-shadow:0 6px 18px rgba(8,17,32,.12)}
+.ed-bt.pri{background:#081120;color:#F8F9FB;border-color:#081120}
+.ed-bt:focus-visible{outline:2px solid #2C4D80;outline-offset:2px}
+.ed-msg{font:500 13px var(--display);color:#081120;background:#fff;border:1px solid #E2E6EC;border-radius:4px;padding:9px 12px;box-shadow:0 6px 18px rgba(8,17,32,.12)}
+html.editando [data-ed]{outline:1px dashed rgba(205,184,150,.9);outline-offset:3px;cursor:text}
+html.editando [data-ed]:hover{outline-color:#7D6849}
+html.editando [data-ed]:focus{outline:2px solid #CDB896;background:rgba(205,184,150,.12)}
+html.editando [data-ed].mudou{outline-style:solid;outline-color:#2C4D80}
+</style>
+<style>
+/* editor de tamanhos: o bloco escolhido ganha o seletor da marca; arrastar um canto aumenta ou reduz */
+html.tamanhos [data-tm]{cursor:pointer;outline:1px dashed rgba(205,184,150,.55);outline-offset:2px}
+html.tamanhos [data-tm]:hover{outline-color:#7D6849}
+html.tamanhos [data-tmt]{outline-color:rgba(205,184,150,.35)}
+.tm-sel{position:absolute;z-index:95;border:1px solid #CDB896;pointer-events:none}
+.tm-sel[hidden]{display:none!important}
+.tm-h{position:absolute;width:12px;height:12px;background:#CDB896;pointer-events:auto;touch-action:none}
+.tm-h[data-c="nw"]{left:-6px;top:-6px;cursor:nwse-resize}.tm-h[data-c="ne"]{right:-6px;top:-6px;cursor:nesw-resize}
+.tm-h[data-c="sw"]{left:-6px;bottom:-6px;cursor:nesw-resize}.tm-h[data-c="se"]{right:-6px;bottom:-6px;cursor:nwse-resize}
+.tm-med{position:absolute;left:0;top:calc(100% + 10px);white-space:nowrap;font:500 11px var(--mono,monospace);letter-spacing:.1em;text-transform:uppercase;color:#081120;background:#CDB896;padding:4px 7px;border-radius:4px}
+</style>
+<style>
+/* tamanho padrão do site no computador: o que antes se via com o navegador em 90% */
+@media (min-width:901px){html{zoom:.9}}
+</style>
+<style>
+/* rolagem: o navegador não “segue” as partes animadas que mudam de tamanho (isso fazia a página pular sozinha) */
+html,body{overflow-anchor:none}
+
+/* menu: Serviços abre uma lista com os 3 produtos */
+.sv-m{position:relative;display:flex;align-items:center}
+.sv-bt{display:inline-flex;align-items:center;gap:6px;background:none;border:0;padding:0;cursor:pointer;font:inherit;font-weight:500;color:#081120}
+.sv-bt:hover{color:#2C4D80}
+.sv-bt svg{width:10px;height:10px;transition:transform .2s}
+.sv-m.aberto .sv-bt svg{transform:rotate(180deg)}
+.sv-m.atual .sv-bt span{text-decoration:underline;text-underline-offset:6px;text-decoration-color:#CDB896;text-decoration-thickness:2px}
+.sv-bt:focus-visible{outline:2px solid #E3B04B;outline-offset:4px;border-radius:4px}
+.sv-sub{position:absolute;top:calc(100% + 14px);left:-16px;min-width:210px;background:#F8F9FB;border:1px solid rgba(8,17,32,.08);border-radius:10px;box-shadow:0 14px 34px rgba(5,11,22,.16);padding:6px;display:none;flex-direction:column;z-index:60}
+.sv-sub::before{content:"";position:absolute;left:0;right:0;top:-16px;height:16px}
+.sv-m.aberto .sv-sub{display:flex}
+@media (min-width:981px) and (hover:hover){.sv-m:hover .sv-sub{display:flex}.sv-m:hover .sv-bt svg{transform:rotate(180deg)}}
+.top .links .sv-sub a{display:block;padding:10px 12px;border-radius:6px;white-space:nowrap}
+.top .links .sv-sub a:hover{background:#EEF1F5}
+@media (max-width:980px){
+  .sv-m{flex-direction:column;align-items:stretch}
+  .sv-bt{padding:12px 10px;justify-content:space-between;width:100%}
+  .sv-sub{position:static;display:flex;box-shadow:none;border:0;background:none;padding:0 0 0 12px;min-width:0}
+  .sv-sub::before{display:none}
+  .sv-bt svg{display:none}
+}
+
+/* título do topo no padrão da marca: início normal e final em negrito (igual às páginas de serviço) */
+.pg-hero .pg-h1{font-weight:400!important}.pg-hero .pg-h1 b{font-weight:700}
+
+/* botão do menu no celular: ícone de três tracinhos que vira um X ao abrir */
+.menu-bt{display:none;align-items:center;justify-content:center;width:44px;height:44px;padding:0!important;font-size:0!important}
+@media (max-width:900px){.menu-bt{display:inline-flex!important}}
+.mb-ic{position:relative;width:20px;height:14px;display:block}
+.mb-ic i{position:absolute;left:0;right:0;height:2px;border-radius:2px;background:currentColor;transition:transform .25s ease,opacity .2s ease,top .25s ease}
+.mb-ic i:nth-child(1){top:0}.mb-ic i:nth-child(2){top:6px}.mb-ic i:nth-child(3){top:12px}
+.menu-bt[aria-expanded="true"] .mb-ic i:nth-child(1){top:6px;transform:rotate(45deg)}
+.menu-bt[aria-expanded="true"] .mb-ic i:nth-child(2){opacity:0}
+.menu-bt[aria-expanded="true"] .mb-ic i:nth-child(3){top:6px;transform:rotate(-45deg)}
+
+/* redes sociais no rodapé, discretas */
+.ft-redes{display:flex;align-items:center;gap:6px}
+.ft-redes a{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:4px;color:rgba(220,228,239,.55);transition:color .2s,background .2s}
+.ft-redes a:hover{color:#CDB896;background:rgba(255,255,255,.05)}
+.ft-redes a:focus-visible{outline:2px solid #CDB896;outline-offset:2px}
+.au-rod .ft-redes a{color:currentColor;opacity:.6}.au-rod .ft-redes a:hover{opacity:1;background:transparent}
+
+/* rodapé: links das páginas */
+footer .wrap{flex-wrap:wrap;row-gap:20px}
+.ft-nav{order:5;width:100%;display:flex;flex-wrap:wrap;gap:8px 24px;padding-top:20px;border-top:1px solid rgba(220,228,239,.1)}
+.ft-nav a{font-size:14px;color:rgba(220,228,239,.6);text-decoration:none;transition:color .2s}
+.ft-nav a:hover{color:#CDB896}
+
+/* formulário: aviso de dados e campo-armadilha contra robôs */
+.ct-lgpd{margin:0;font-size:13px;color:#4F5A6B}
+.ct-hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+.ct-form button[disabled]{opacity:.7;cursor:progress}
+
+/* formulário: aviso de erro em cada campo */
+.ct-ferr{display:block;margin-top:6px;font-size:13px;font-weight:500;color:#9B2C2C;line-height:1.4}
+.ct-form [aria-invalid="true"]{border-color:#C24141!important;box-shadow:0 0 0 3px rgba(194,65,65,.12)!important}
+
+/* WhatsApp no contato (16/11) */
+.ct-wpp{margin-top:28px;padding-top:24px;border-top:1px solid rgba(220,228,239,.14)}
+.ct-wpp-t{margin:0 0 12px;color:#DCE4EF;font-size:16px}
+.ct-wpp-bt{display:inline-flex;align-items:center;gap:10px;padding:11px 18px;border:1px solid #CDB896;border-radius:4px;color:#F8F9FB;font-weight:600;font-size:16px;text-decoration:none;transition:background .2s,color .2s}
+.ct-wpp-bt svg{color:#CDB896;flex:none}
+.ct-wpp-bt:hover{background:rgba(205,184,150,.12)}
+.ct-wpp-bt:focus-visible{outline:2px solid #CDB896;outline-offset:3px}
+
+/* modal de confirmação (16/11) */
+.ct-modal{width:min(520px,calc(100vw - 32px));max-width:none;padding:44px 40px 36px;border:0;border-radius:10px;background:#F8F9FB;color:#081120;box-shadow:0 30px 80px rgba(8,17,32,.45);text-align:left;overflow:visible}
+.ct-modal::backdrop{background:rgba(8,17,32,.62);backdrop-filter:blur(4px)}
+.ct-modal[open]{animation:ctm .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes ctm{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+.ct-modal-x{position:absolute;top:12px;right:12px;width:36px;height:36px;border:0;border-radius:4px;background:transparent;color:#7D6849;font-size:26px;line-height:1;cursor:pointer}
+.ct-modal-x:hover{background:#EEF1F5}
+.ct-modal-ok{display:block;position:relative;width:48px;height:48px;margin-bottom:20px;border:1px solid #CDB896}
+.ct-modal-ok::before{content:"";position:absolute;left:15px;top:14px;width:16px;height:8px;border-left:2px solid #7D6849;border-bottom:2px solid #7D6849;transform:rotate(-45deg)}
+.ct-modal-ok::after{content:"";position:absolute;inset:-4px;background:linear-gradient(#CDB896,#CDB896) 0 0/7px 7px no-repeat,linear-gradient(#CDB896,#CDB896) 100% 0/7px 7px no-repeat,linear-gradient(#CDB896,#CDB896) 0 100%/7px 7px no-repeat,linear-gradient(#CDB896,#CDB896) 100% 100%/7px 7px no-repeat}
+.ct-modal-eb{margin:0 0 10px;color:#7D6849}
+.ct-modal-h{margin:0 0 16px;font-size:30px;line-height:1.15;font-weight:400;letter-spacing:-.01em;color:#081120}
+.ct-modal-h b{font-weight:700}
+.ct-modal-p{margin:0 0 10px;font-size:16px;line-height:1.55;color:#3A4558}
+.ct-modal-acoes{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:26px}
+.ct-modal-wpp{display:inline-flex;align-items:center;gap:10px;padding:13px 20px;border-radius:4px;background:#081120;color:#F8F9FB;font-weight:600;font-size:16px;text-decoration:none;transition:background .2s}
+.ct-modal-wpp svg{color:#CDB896}
+.ct-modal-wpp:hover{background:#16233A}
+.ct-modal-fecha{border:0;background:none;padding:8px 4px;color:#7D6849;font:inherit;font-size:15px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.ct-modal-wpp:focus-visible,.ct-modal-fecha:focus-visible,.ct-modal-x:focus-visible{outline:2px solid #CDB896;outline-offset:3px}
+@media (max-width:560px){.ct-modal{padding:40px 24px 28px}.ct-modal-h{font-size:26px}.ct-modal-wpp{width:100%;justify-content:center}.ct-modal-fecha{width:100%}}
+@media (prefers-reduced-motion:reduce){.ct-modal[open]{animation:none}}
+
+/* WhatsApp do topo com e-mail (16/11) */
+.ct-wpp-t{display:block;max-width:440px;line-height:1.5}
+.ct-wpp-l{display:flex;gap:8px;max-width:480px}
+.ct-wpp-l input{flex:1;min-width:0;padding:12px 14px;border:1px solid rgba(220,228,239,.28);border-radius:4px;background:rgba(255,255,255,.06);color:#F8F9FB;font:inherit;font-size:16px}
+.ct-wpp-l input::placeholder{color:rgba(220,228,239,.5)}
+.ct-wpp-l input:focus{outline:none;border-color:#CDB896;background:rgba(255,255,255,.09)}
+.ct-wpp-l input[aria-invalid=true]{border-color:#E8A0A0}
+.ct-wpp-bt{cursor:pointer;background:transparent;font-family:inherit;white-space:nowrap}
+.ct-wpp-err{display:block;margin-top:8px;color:#F2B8B8;font-size:14px}
+@media (max-width:560px){.ct-wpp-l{flex-direction:column}.ct-wpp-bt{justify-content:center}}
+
+/* WhatsApp do topo: campo e botão numa peça só (16/11) */
+.ct-wpp-cola{gap:0;padding:4px;border:1px solid rgba(220,228,239,.28);border-radius:4px;background:rgba(255,255,255,.06);transition:border-color .2s}
+.ct-wpp-cola:focus-within{border-color:#CDB896}
+.ct-wpp-cola input{border:0!important;background:transparent!important;padding:10px 12px}
+.ct-wpp-cola:has(input[aria-invalid=true]){border-color:#E8A0A0}
+.ct-wpp-cola .ct-wpp-bt{border:0;background:#CDB896;color:#081120;padding:10px 16px}
+.ct-wpp-cola .ct-wpp-bt svg{color:#081120}
+.ct-wpp-cola .ct-wpp-bt:hover{background:#E2D2B6}
+.ct-wpp-cola .w-c{display:none}
+.ct-wpp,.ct-wpp-cola{max-width:100%;box-sizing:border-box}.ct-wpp-cola input{width:0;flex:1 1 0;min-width:0}.ct-wpp-cola .ct-wpp-bt{flex:none}
+@media (max-width:560px){.ct-wpp-l.ct-wpp-cola{flex-direction:row}.ct-wpp-cola .w-l{display:none}.ct-wpp-cola .w-c{display:inline}.ct-wpp-cola .ct-wpp-bt{padding:10px 12px}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <nav class="wrap nav" aria-label="Principal">
+    <a class="logo lg-m" href="index.html" aria-label="BoFu, início"><svg class="lg-f" viewBox="0 0 100 100" aria-hidden="true"><polygon points="10,9 90,9 83.6,31 16.4,31" fill="currentColor"/><polygon points="20,39 80,39 73.6,61 26.4,61" fill="currentColor"/><polygon points="30,69 70,69 64.6,91 35.4,91" fill="#CDB896"/></svg>BoFu<span class="lg-a" aria-hidden="true"><i></i><i></i><i></i><i></i></span></a>
+    <div class="links" id="menu-links">
+      <div class="sv-m"><button type="button" class="sv-bt" aria-expanded="false" aria-controls="sv-sub"><span>Serviços</span><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><div class="sv-sub" id="sv-sub"><a href="produto-diagnostico.html">Raio-x</a><a href="produto-estruturacao.html">Estruturação</a><a href="produto-automatizacao.html">Funil autônomo</a></div></div><a href="comparar-servicos.html">Preços</a><a href="funil-os.html">Funil OS</a>
+      <a class="btn btn-ouro" href="contato.html" aria-current="page">Quero estruturar meu funil</a>
+    </div>
+    <button type="button" class="menu-bt" id="menu-bt" aria-expanded="false" aria-controls="menu-links" aria-label="Abrir menu"><span class="mb-ic" aria-hidden="true"><i></i><i></i><i></i></span></button>
+  </nav>
+</header>
+
+<main id="conteudo">
+<section class="hero pg-hero ct-hero" id="topo" aria-labelledby="h-pg">
+  <div class="wrap">
+    <div class="hero-box">
+      <div class="hero-in ct-grid">
+        <div class="hero-txt">
+          <p class="selo-hero eb">Contato</p>
+          <h1 id="h-pg" class="pg-h1">Vamos olhar <b>o seu funil.</b></h1>
+          <p class="sub">Você me conta o que está travando, e eu te digo qual serviço faz sentido, se algum fizer.</p>
+          <form class="ct-wpp" id="ct-wpp" novalidate><label class="ct-wpp-t" for="w-email">Prefere falar pelo WhatsApp? Deixe seu e-mail e a conversa abre por lá.</label><div class="ct-wpp-l ct-wpp-cola"><input id="w-email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="Seu e-mail" required aria-describedby="e-wemail"><button type="submit" class="ct-wpp-bt"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg><span class="w-l">Chamar no WhatsApp</span><span class="w-c">WhatsApp</span></button></div><span class="ct-ferr ct-wpp-err" id="e-wemail" hidden></span></form>
+        </div>
+        <form class="ct-form" id="ct-form" novalidate>
+          <div class="ct-2"><label for="f-nome">Nome<input id="f-nome" name="nome" autocomplete="name" maxlength="80" required aria-describedby="e-nome"><span class="ct-ferr" id="e-nome" hidden></span></label>
+          <label for="f-email">E-mail de trabalho<input id="f-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" required aria-describedby="e-email"><span class="ct-ferr" id="e-email" hidden></span></label></div>
+          <div class="ct-2"><label for="f-tel">Telefone ou WhatsApp<input id="f-tel" name="telefone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="(11) 91234-5678" maxlength="15" required aria-describedby="e-tel"><span class="ct-ferr" id="e-tel" hidden></span></label>
+          <label for="f-site">Site da empresa<input id="f-site" name="empresa" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="suaempresa.com.br" maxlength="120" required aria-describedby="e-site"><span class="ct-ferr" id="e-site" hidden></span></label></div>
+          <div class="ct-2"><label for="f-cargo">Cargo<input id="f-cargo" name="cargo" autocomplete="organization-title" maxlength="80" required aria-describedby="e-cargo"><span class="ct-ferr" id="e-cargo" hidden></span></label>
+          <label for="f-serv">O que te interessa<select id="f-serv" name="servico"><option>Ainda não sei</option><option>Raio-x do funil</option><option>Estruturação do funil</option><option>Funil autônomo com IA</option><option>Funil OS</option></select></label></div>
+          <label for="f-msg">O que está travando no seu funil hoje?<textarea id="f-msg" name="mensagem" rows="4"></textarea></label>
+          <button type="submit" class="btn btn-ouro">Quero estruturar meu funil</button>
+          <p class="ct-erro" id="ct-erro" hidden>Preencha nome, e-mail e empresa pra eu conseguir te responder.</p>
+          <p class="ct-ok" id="ct-ok" hidden>Recebi. Vou te responder por e-mail pra marcar a conversa.</p>
+          <p class="ct-erro" id="ct-falha" hidden>Não deu para enviar agora. Tente de novo em instantes.</p>
+          <p class="ct-lgpd">Seus dados são usados só para responder o seu contato.</p>
+          <div class="ct-hp" aria-hidden="true"><label>Não preencha este campo<input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<dialog class="ct-modal" id="ct-modal" aria-labelledby="ct-modal-h">
+  <button type="button" class="ct-modal-x" id="ct-modal-x" aria-label="Fechar">&times;</button>
+  <span class="ct-modal-ok" aria-hidden="true"></span>
+  <p class="eb ct-modal-eb">Contato recebido</p>
+  <h2 id="ct-modal-h" class="ct-modal-h">Agora é <b>com a gente.</b></h2>
+  <p class="ct-modal-p">Em breve você vai receber o contato pra marcar a conversa.</p>
+  <p class="ct-modal-p">Quer adiantar? Manda um oi no WhatsApp e a conversa já começa por lá.</p>
+  <div class="ct-modal-acoes">
+    <a class="ct-modal-wpp" id="ct-modal-wpp" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg><span>Chamar no WhatsApp</span></a>
+    <button type="button" class="ct-modal-fecha" id="ct-modal-fecha">Agora não</button>
+  </div>
+</dialog>
+</main>
+<footer>
+  <div class="wrap">
+    <a class="logo lg-m lg-claro" href="#topo" aria-label="BoFu, início"><svg class="lg-f" viewBox="0 0 100 100" aria-hidden="true"><polygon points="10,9 90,9 83.6,31 16.4,31" fill="currentColor"/><polygon points="20,39 80,39 73.6,61 26.4,61" fill="currentColor"/><polygon points="30,69 70,69 64.6,91 35.4,91" fill="#CDB896"/></svg>BoFu<span class="lg-a" aria-hidden="true"><i></i><i></i><i></i><i></i></span></a>
+    <p class="rot" style="font-size:12px">O funil funciona. Ele só precisa de estrutura.</p><div class="ft-redes"><a href="https://www.instagram.com/bofu.consultoria" target="_blank" rel="noopener" aria-label="Instagram da BoFu"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.linkedin.com/company/bofu-consultoria/" target="_blank" rel="noopener" aria-label="LinkedIn da BoFu"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.84-2.05 3.79-2.05C20.6 8.65 21 11.3 21 14.7V21h-4v-5.6c0-1.34-.03-3.06-1.86-3.06-1.87 0-2.15 1.46-2.15 2.96V21H9z"/></svg></a></div><nav class="ft-nav" aria-label="Rodapé"><a href="produto-diagnostico.html">Raio-x</a><a href="produto-estruturacao.html">Estruturação</a><a href="produto-automatizacao.html">Funil autônomo</a><a href="comparar-servicos.html">Preços</a><a href="funil-os.html">Funil OS</a><a href="bofu-automatiza.html">BoFu Automatiza</a><a href="contato.html">Contato</a></nav>
+  </div>
+</footer>
+
+
+
 <script>
 (function(){
   var box=document.getElementById('ct'); if(!box) return;
@@ -1252,19 +1399,7 @@ f.addEventListener('submit',function(e){e.preventDefault();
 b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',String(o));b.setAttribute('aria-label',o?'Fechar menu':'Abrir menu');});})();
 </script>
 <script>(function(){var t=document.querySelector('.top');if(!t)return;function f(){t.classList.toggle('rolou',window.scrollY>24)}f();window.addEventListener('scroll',f,{passive:true})})();</script>
-<style>
-/* editor de textos */
-.ed-bar{position:fixed;left:max(16px,env(safe-area-inset-left,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:80;display:flex;gap:8px;align-items:center;font-family:var(--display)}
-.ed-bar[hidden]{display:none!important}
-.ed-bt{min-height:40px;padding:0 14px;border-radius:4px;border:1px solid #E2E6EC;background:#fff;color:#081120;font:600 14px var(--display);cursor:pointer;box-shadow:0 6px 18px rgba(8,17,32,.12)}
-.ed-bt.pri{background:#081120;color:#F8F9FB;border-color:#081120}
-.ed-bt:focus-visible{outline:2px solid #2C4D80;outline-offset:2px}
-.ed-msg{font:500 13px var(--display);color:#081120;background:#fff;border:1px solid #E2E6EC;border-radius:4px;padding:9px 12px;box-shadow:0 6px 18px rgba(8,17,32,.12)}
-html.editando [data-ed]{outline:1px dashed rgba(205,184,150,.9);outline-offset:3px;cursor:text}
-html.editando [data-ed]:hover{outline-color:#7D6849}
-html.editando [data-ed]:focus{outline:2px solid #CDB896;background:rgba(205,184,150,.12)}
-html.editando [data-ed].mudou{outline-style:solid;outline-color:#2C4D80}
-</style>
+
 
 <script>
 /* modal de confirmação do contato (16/11) */
@@ -1332,137 +1467,9 @@ bSv.addEventListener('click',async function(){if(salvando||(!art&&!local))return
     else aviso('Não deu para salvar agora. Tente de novo em instantes.')}});
 (async function(){if(local){bar.hidden=false;return}/* só na página em tela cheia: dentro do protótipo (iframe) não aparece */try{if(window.parent!==window&&window.parent.document&&window.parent.document.getElementById('site'))return}catch(e){}if(!window.claude||!window.claude.use)return;try{art=await window.claude.use('artifact')}catch(e){art=null}if(!art)return;var u=null;try{u=await window.claude.use('user')}catch(e){u=null}var pode=false;try{pode=!!(u&&(u.canEdit()||u.isOwner()))}catch(e){pode=false}if(pode)bar.hidden=false})();
 })();</script>
-<style>
-/* editor de tamanhos: o bloco escolhido ganha o seletor da marca; arrastar um canto aumenta ou reduz */
-html.tamanhos [data-tm]{cursor:pointer;outline:1px dashed rgba(205,184,150,.55);outline-offset:2px}
-html.tamanhos [data-tm]:hover{outline-color:#7D6849}
-html.tamanhos [data-tmt]{outline-color:rgba(205,184,150,.35)}
-.tm-sel{position:absolute;z-index:95;border:1px solid #CDB896;pointer-events:none}
-.tm-sel[hidden]{display:none!important}
-.tm-h{position:absolute;width:12px;height:12px;background:#CDB896;pointer-events:auto;touch-action:none}
-.tm-h[data-c="nw"]{left:-6px;top:-6px;cursor:nwse-resize}.tm-h[data-c="ne"]{right:-6px;top:-6px;cursor:nesw-resize}
-.tm-h[data-c="sw"]{left:-6px;bottom:-6px;cursor:nesw-resize}.tm-h[data-c="se"]{right:-6px;bottom:-6px;cursor:nwse-resize}
-.tm-med{position:absolute;left:0;top:calc(100% + 10px);white-space:nowrap;font:500 11px var(--mono,monospace);letter-spacing:.1em;text-transform:uppercase;color:#081120;background:#CDB896;padding:4px 7px;border-radius:4px}
-</style>
-<style>
-/* tamanho padrão do site no computador: o que antes se via com o navegador em 90% */
-@media (min-width:901px){html{zoom:.9}}
-</style>
-<style>
-/* rolagem: o navegador não “segue” as partes animadas que mudam de tamanho (isso fazia a página pular sozinha) */
-html,body{overflow-anchor:none}
 
-/* menu: Serviços abre uma lista com os 3 produtos */
-.sv-m{position:relative;display:flex;align-items:center}
-.sv-bt{display:inline-flex;align-items:center;gap:6px;background:none;border:0;padding:0;cursor:pointer;font:inherit;font-weight:500;color:#081120}
-.sv-bt:hover{color:#2C4D80}
-.sv-bt svg{width:10px;height:10px;transition:transform .2s}
-.sv-m.aberto .sv-bt svg{transform:rotate(180deg)}
-.sv-m.atual .sv-bt span{text-decoration:underline;text-underline-offset:6px;text-decoration-color:#CDB896;text-decoration-thickness:2px}
-.sv-bt:focus-visible{outline:2px solid #E3B04B;outline-offset:4px;border-radius:4px}
-.sv-sub{position:absolute;top:calc(100% + 14px);left:-16px;min-width:210px;background:#F8F9FB;border:1px solid rgba(8,17,32,.08);border-radius:10px;box-shadow:0 14px 34px rgba(5,11,22,.16);padding:6px;display:none;flex-direction:column;z-index:60}
-.sv-sub::before{content:"";position:absolute;left:0;right:0;top:-16px;height:16px}
-.sv-m.aberto .sv-sub{display:flex}
-@media (min-width:981px) and (hover:hover){.sv-m:hover .sv-sub{display:flex}.sv-m:hover .sv-bt svg{transform:rotate(180deg)}}
-.top .links .sv-sub a{display:block;padding:10px 12px;border-radius:6px;white-space:nowrap}
-.top .links .sv-sub a:hover{background:#EEF1F5}
-@media (max-width:980px){
-  .sv-m{flex-direction:column;align-items:stretch}
-  .sv-bt{padding:12px 10px;justify-content:space-between;width:100%}
-  .sv-sub{position:static;display:flex;box-shadow:none;border:0;background:none;padding:0 0 0 12px;min-width:0}
-  .sv-sub::before{display:none}
-  .sv-bt svg{display:none}
-}
 
-/* título do topo no padrão da marca: início normal e final em negrito (igual às páginas de serviço) */
-.pg-hero .pg-h1{font-weight:400!important}.pg-hero .pg-h1 b{font-weight:700}
 
-/* botão do menu no celular: ícone de três tracinhos que vira um X ao abrir */
-.menu-bt{display:none;align-items:center;justify-content:center;width:44px;height:44px;padding:0!important;font-size:0!important}
-@media (max-width:900px){.menu-bt{display:inline-flex!important}}
-.mb-ic{position:relative;width:20px;height:14px;display:block}
-.mb-ic i{position:absolute;left:0;right:0;height:2px;border-radius:2px;background:currentColor;transition:transform .25s ease,opacity .2s ease,top .25s ease}
-.mb-ic i:nth-child(1){top:0}.mb-ic i:nth-child(2){top:6px}.mb-ic i:nth-child(3){top:12px}
-.menu-bt[aria-expanded="true"] .mb-ic i:nth-child(1){top:6px;transform:rotate(45deg)}
-.menu-bt[aria-expanded="true"] .mb-ic i:nth-child(2){opacity:0}
-.menu-bt[aria-expanded="true"] .mb-ic i:nth-child(3){top:6px;transform:rotate(-45deg)}
-
-/* redes sociais no rodapé, discretas */
-.ft-redes{display:flex;align-items:center;gap:6px}
-.ft-redes a{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:4px;color:rgba(220,228,239,.55);transition:color .2s,background .2s}
-.ft-redes a:hover{color:#CDB896;background:rgba(255,255,255,.05)}
-.ft-redes a:focus-visible{outline:2px solid #CDB896;outline-offset:2px}
-.au-rod .ft-redes a{color:currentColor;opacity:.6}.au-rod .ft-redes a:hover{opacity:1;background:transparent}
-
-/* rodapé: links das páginas */
-footer .wrap{flex-wrap:wrap;row-gap:20px}
-.ft-nav{order:5;width:100%;display:flex;flex-wrap:wrap;gap:8px 24px;padding-top:20px;border-top:1px solid rgba(220,228,239,.1)}
-.ft-nav a{font-size:14px;color:rgba(220,228,239,.6);text-decoration:none;transition:color .2s}
-.ft-nav a:hover{color:#CDB896}
-
-/* formulário: aviso de dados e campo-armadilha contra robôs */
-.ct-lgpd{margin:0;font-size:13px;color:#4F5A6B}
-.ct-hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
-.ct-form button[disabled]{opacity:.7;cursor:progress}
-
-/* formulário: aviso de erro em cada campo */
-.ct-ferr{display:block;margin-top:6px;font-size:13px;font-weight:500;color:#9B2C2C;line-height:1.4}
-.ct-form [aria-invalid="true"]{border-color:#C24141!important;box-shadow:0 0 0 3px rgba(194,65,65,.12)!important}
-
-/* WhatsApp no contato (16/11) */
-.ct-wpp{margin-top:28px;padding-top:24px;border-top:1px solid rgba(220,228,239,.14)}
-.ct-wpp-t{margin:0 0 12px;color:#DCE4EF;font-size:16px}
-.ct-wpp-bt{display:inline-flex;align-items:center;gap:10px;padding:11px 18px;border:1px solid #CDB896;border-radius:4px;color:#F8F9FB;font-weight:600;font-size:16px;text-decoration:none;transition:background .2s,color .2s}
-.ct-wpp-bt svg{color:#CDB896;flex:none}
-.ct-wpp-bt:hover{background:rgba(205,184,150,.12)}
-.ct-wpp-bt:focus-visible{outline:2px solid #CDB896;outline-offset:3px}
-
-/* modal de confirmação (16/11) */
-.ct-modal{width:min(520px,calc(100vw - 32px));max-width:none;padding:44px 40px 36px;border:0;border-radius:10px;background:#F8F9FB;color:#081120;box-shadow:0 30px 80px rgba(8,17,32,.45);text-align:left;overflow:visible}
-.ct-modal::backdrop{background:rgba(8,17,32,.62);backdrop-filter:blur(4px)}
-.ct-modal[open]{animation:ctm .35s cubic-bezier(.2,.8,.2,1)}
-@keyframes ctm{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
-.ct-modal-x{position:absolute;top:12px;right:12px;width:36px;height:36px;border:0;border-radius:4px;background:transparent;color:#7D6849;font-size:26px;line-height:1;cursor:pointer}
-.ct-modal-x:hover{background:#EEF1F5}
-.ct-modal-ok{display:block;position:relative;width:48px;height:48px;margin-bottom:20px;border:1px solid #CDB896}
-.ct-modal-ok::before{content:"";position:absolute;left:15px;top:14px;width:16px;height:8px;border-left:2px solid #7D6849;border-bottom:2px solid #7D6849;transform:rotate(-45deg)}
-.ct-modal-ok::after{content:"";position:absolute;inset:-4px;background:linear-gradient(#CDB896,#CDB896) 0 0/7px 7px no-repeat,linear-gradient(#CDB896,#CDB896) 100% 0/7px 7px no-repeat,linear-gradient(#CDB896,#CDB896) 0 100%/7px 7px no-repeat,linear-gradient(#CDB896,#CDB896) 100% 100%/7px 7px no-repeat}
-.ct-modal-eb{margin:0 0 10px;color:#7D6849}
-.ct-modal-h{margin:0 0 16px;font-size:30px;line-height:1.15;font-weight:400;letter-spacing:-.01em;color:#081120}
-.ct-modal-h b{font-weight:700}
-.ct-modal-p{margin:0 0 10px;font-size:16px;line-height:1.55;color:#3A4558}
-.ct-modal-acoes{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:26px}
-.ct-modal-wpp{display:inline-flex;align-items:center;gap:10px;padding:13px 20px;border-radius:4px;background:#081120;color:#F8F9FB;font-weight:600;font-size:16px;text-decoration:none;transition:background .2s}
-.ct-modal-wpp svg{color:#CDB896}
-.ct-modal-wpp:hover{background:#16233A}
-.ct-modal-fecha{border:0;background:none;padding:8px 4px;color:#7D6849;font:inherit;font-size:15px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
-.ct-modal-wpp:focus-visible,.ct-modal-fecha:focus-visible,.ct-modal-x:focus-visible{outline:2px solid #CDB896;outline-offset:3px}
-@media (max-width:560px){.ct-modal{padding:40px 24px 28px}.ct-modal-h{font-size:26px}.ct-modal-wpp{width:100%;justify-content:center}.ct-modal-fecha{width:100%}}
-@media (prefers-reduced-motion:reduce){.ct-modal[open]{animation:none}}
-
-/* WhatsApp do topo com e-mail (16/11) */
-.ct-wpp-t{display:block;max-width:440px;line-height:1.5}
-.ct-wpp-l{display:flex;gap:8px;max-width:480px}
-.ct-wpp-l input{flex:1;min-width:0;padding:12px 14px;border:1px solid rgba(220,228,239,.28);border-radius:4px;background:rgba(255,255,255,.06);color:#F8F9FB;font:inherit;font-size:16px}
-.ct-wpp-l input::placeholder{color:rgba(220,228,239,.5)}
-.ct-wpp-l input:focus{outline:none;border-color:#CDB896;background:rgba(255,255,255,.09)}
-.ct-wpp-l input[aria-invalid=true]{border-color:#E8A0A0}
-.ct-wpp-bt{cursor:pointer;background:transparent;font-family:inherit;white-space:nowrap}
-.ct-wpp-err{display:block;margin-top:8px;color:#F2B8B8;font-size:14px}
-@media (max-width:560px){.ct-wpp-l{flex-direction:column}.ct-wpp-bt{justify-content:center}}
-
-/* WhatsApp do topo: campo e botão numa peça só (16/11) */
-.ct-wpp-cola{gap:0;padding:4px;border:1px solid rgba(220,228,239,.28);border-radius:4px;background:rgba(255,255,255,.06);transition:border-color .2s}
-.ct-wpp-cola:focus-within{border-color:#CDB896}
-.ct-wpp-cola input{border:0!important;background:transparent!important;padding:10px 12px}
-.ct-wpp-cola:has(input[aria-invalid=true]){border-color:#E8A0A0}
-.ct-wpp-cola .ct-wpp-bt{border:0;background:#CDB896;color:#081120;padding:10px 16px}
-.ct-wpp-cola .ct-wpp-bt svg{color:#081120}
-.ct-wpp-cola .ct-wpp-bt:hover{background:#E2D2B6}
-.ct-wpp-cola .w-c{display:none}
-.ct-wpp,.ct-wpp-cola{max-width:100%;box-sizing:border-box}.ct-wpp-cola input{width:0;flex:1 1 0;min-width:0}.ct-wpp-cola .ct-wpp-bt{flex:none}
-@media (max-width:560px){.ct-wpp-l.ct-wpp-cola{flex-direction:row}.ct-wpp-cola .w-l{display:none}.ct-wpp-cola .w-c{display:inline}.ct-wpp-cola .ct-wpp-bt{padding:10px 12px}}
-</style>
 <script type="application/json" id="cf-tamanhos">{}</script>
 <script>(function(){
 /* Editar tamanhos (só no servidor local): clique num bloco ou num texto e arraste um dos quadradinhos dos cantos.

@@ -168,6 +168,58 @@ html.tamanhos [data-tmt]{outline-color:rgba(205,184,150,.35)}
 .tm-h[data-c="se"]{right:-6px;bottom:-6px;cursor:nwse-resize}
 .tm-med{position:absolute;left:0;top:calc(100% + 10px);white-space:nowrap;font:500 11px var(--mono,monospace);letter-spacing:.1em;text-transform:uppercase;color:#081120;background:#CDB896;padding:4px 7px;border-radius:4px}
 </style>
+<style>
+/* editor de tamanhos: o bloco escolhido ganha o seletor da marca; arrastar um canto aumenta ou reduz */
+html.tamanhos [data-tm]{cursor:pointer;outline:1px dashed rgba(205,184,150,.55);outline-offset:2px}
+html.tamanhos [data-tm]:hover{outline-color:#7D6849}
+html.tamanhos [data-tmt]{outline-color:rgba(205,184,150,.35)}
+.tm-sel{position:absolute;z-index:95;border:1px solid #CDB896;pointer-events:none}
+.tm-sel[hidden]{display:none!important}
+.tm-h{position:absolute;width:12px;height:12px;background:#CDB896;pointer-events:auto;touch-action:none}
+.tm-h[data-c="nw"]{left:-6px;top:-6px;cursor:nwse-resize}.tm-h[data-c="ne"]{right:-6px;top:-6px;cursor:nesw-resize}
+.tm-h[data-c="sw"]{left:-6px;bottom:-6px;cursor:nesw-resize}.tm-h[data-c="se"]{right:-6px;bottom:-6px;cursor:nwse-resize}
+.tm-med{position:absolute;left:0;top:calc(100% + 10px);white-space:nowrap;font:500 11px var(--mono,monospace);letter-spacing:.1em;text-transform:uppercase;color:#081120;background:#CDB896;padding:4px 7px;border-radius:4px}
+</style>
+<style>
+/* tamanho padrão do site no computador: o que antes se via com o navegador em 90% */
+@media (min-width:901px){html{zoom:.9}}
+</style>
+<style>
+/* rolagem: o navegador não “segue” as partes animadas que mudam de tamanho (isso fazia a página pular sozinha) */
+html,body{overflow-anchor:none}
+
+/* menu: Serviços abre uma lista com os 3 produtos */
+.sv-m{position:relative;display:flex;align-items:center}
+.sv-bt{display:inline-flex;align-items:center;gap:6px;background:none;border:0;padding:0;cursor:pointer;font:inherit;font-weight:500;color:#081120}
+.sv-bt:hover{color:#2C4D80}
+.sv-bt svg{width:10px;height:10px;transition:transform .2s}
+.sv-m.aberto .sv-bt svg{transform:rotate(180deg)}
+.sv-m.atual .sv-bt span{text-decoration:underline;text-underline-offset:6px;text-decoration-color:#CDB896;text-decoration-thickness:2px}
+.sv-bt:focus-visible{outline:2px solid #E3B04B;outline-offset:4px;border-radius:4px}
+.sv-sub{position:absolute;top:calc(100% + 14px);left:-16px;min-width:210px;background:#F8F9FB;border:1px solid rgba(8,17,32,.08);border-radius:10px;box-shadow:0 14px 34px rgba(5,11,22,.16);padding:6px;display:none;flex-direction:column;z-index:60}
+.sv-sub::before{content:"";position:absolute;left:0;right:0;top:-16px;height:16px}
+.sv-m.aberto .sv-sub{display:flex}
+@media (min-width:981px) and (hover:hover){.sv-m:hover .sv-sub{display:flex}.sv-m:hover .sv-bt svg{transform:rotate(180deg)}}
+.top .links .sv-sub a{display:block;padding:10px 12px;border-radius:6px;white-space:nowrap}
+.top .links .sv-sub a:hover{background:#EEF1F5}
+@media (max-width:980px){
+  .sv-m{flex-direction:column;align-items:stretch}
+  .sv-bt{padding:12px 10px;justify-content:space-between;width:100%}
+  .sv-sub{position:static;display:flex;box-shadow:none;border:0;background:none;padding:0 0 0 12px;min-width:0}
+  .sv-sub::before{display:none}
+  .sv-bt svg{display:none}
+}
+
+/* título do topo no padrão da marca: início normal e final em negrito (igual às páginas de serviço) */
+.pg-hero .pg-h1{font-weight:400!important}.pg-hero .pg-h1 b{font-weight:700}
+
+/* redes sociais no rodapé, discretas */
+.ft-redes{display:flex;align-items:center;gap:6px}
+.ft-redes a{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:4px;color:rgba(220,228,239,.55);transition:color .2s,background .2s}
+.ft-redes a:hover{color:#CDB896;background:rgba(255,255,255,.05)}
+.ft-redes a:focus-visible{outline:2px solid #CDB896;outline-offset:2px}
+.au-rod .ft-redes a{color:currentColor;opacity:.6}.au-rod .ft-redes a:hover{opacity:1;background:transparent}
+</style>
 </head>
 <body>
 
@@ -378,58 +430,9 @@ bSv.addEventListener('click',async function(){if(salvando||(!art&&!local))return
     else aviso('Não deu para salvar agora. Tente de novo em instantes.')}});
 (async function(){if(local){bar.hidden=false;return}/* só na página em tela cheia: dentro do protótipo (iframe) não aparece */try{if(window.parent!==window&&window.parent.document&&window.parent.document.getElementById('site'))return}catch(e){}if(!window.claude||!window.claude.use)return;try{art=await window.claude.use('artifact')}catch(e){art=null}if(!art)return;var u=null;try{u=await window.claude.use('user')}catch(e){u=null}var pode=false;try{pode=!!(u&&(u.canEdit()||u.isOwner()))}catch(e){pode=false}if(pode)bar.hidden=false})();
 })();</script>
-<style>
-/* editor de tamanhos: o bloco escolhido ganha o seletor da marca; arrastar um canto aumenta ou reduz */
-html.tamanhos [data-tm]{cursor:pointer;outline:1px dashed rgba(205,184,150,.55);outline-offset:2px}
-html.tamanhos [data-tm]:hover{outline-color:#7D6849}
-html.tamanhos [data-tmt]{outline-color:rgba(205,184,150,.35)}
-.tm-sel{position:absolute;z-index:95;border:1px solid #CDB896;pointer-events:none}
-.tm-sel[hidden]{display:none!important}
-.tm-h{position:absolute;width:12px;height:12px;background:#CDB896;pointer-events:auto;touch-action:none}
-.tm-h[data-c="nw"]{left:-6px;top:-6px;cursor:nwse-resize}.tm-h[data-c="ne"]{right:-6px;top:-6px;cursor:nesw-resize}
-.tm-h[data-c="sw"]{left:-6px;bottom:-6px;cursor:nesw-resize}.tm-h[data-c="se"]{right:-6px;bottom:-6px;cursor:nwse-resize}
-.tm-med{position:absolute;left:0;top:calc(100% + 10px);white-space:nowrap;font:500 11px var(--mono,monospace);letter-spacing:.1em;text-transform:uppercase;color:#081120;background:#CDB896;padding:4px 7px;border-radius:4px}
-</style>
-<style>
-/* tamanho padrão do site no computador: o que antes se via com o navegador em 90% */
-@media (min-width:901px){html{zoom:.9}}
-</style>
-<style>
-/* rolagem: o navegador não “segue” as partes animadas que mudam de tamanho (isso fazia a página pular sozinha) */
-html,body{overflow-anchor:none}
 
-/* menu: Serviços abre uma lista com os 3 produtos */
-.sv-m{position:relative;display:flex;align-items:center}
-.sv-bt{display:inline-flex;align-items:center;gap:6px;background:none;border:0;padding:0;cursor:pointer;font:inherit;font-weight:500;color:#081120}
-.sv-bt:hover{color:#2C4D80}
-.sv-bt svg{width:10px;height:10px;transition:transform .2s}
-.sv-m.aberto .sv-bt svg{transform:rotate(180deg)}
-.sv-m.atual .sv-bt span{text-decoration:underline;text-underline-offset:6px;text-decoration-color:#CDB896;text-decoration-thickness:2px}
-.sv-bt:focus-visible{outline:2px solid #E3B04B;outline-offset:4px;border-radius:4px}
-.sv-sub{position:absolute;top:calc(100% + 14px);left:-16px;min-width:210px;background:#F8F9FB;border:1px solid rgba(8,17,32,.08);border-radius:10px;box-shadow:0 14px 34px rgba(5,11,22,.16);padding:6px;display:none;flex-direction:column;z-index:60}
-.sv-sub::before{content:"";position:absolute;left:0;right:0;top:-16px;height:16px}
-.sv-m.aberto .sv-sub{display:flex}
-@media (min-width:981px) and (hover:hover){.sv-m:hover .sv-sub{display:flex}.sv-m:hover .sv-bt svg{transform:rotate(180deg)}}
-.top .links .sv-sub a{display:block;padding:10px 12px;border-radius:6px;white-space:nowrap}
-.top .links .sv-sub a:hover{background:#EEF1F5}
-@media (max-width:980px){
-  .sv-m{flex-direction:column;align-items:stretch}
-  .sv-bt{padding:12px 10px;justify-content:space-between;width:100%}
-  .sv-sub{position:static;display:flex;box-shadow:none;border:0;background:none;padding:0 0 0 12px;min-width:0}
-  .sv-sub::before{display:none}
-  .sv-bt svg{display:none}
-}
 
-/* título do topo no padrão da marca: início normal e final em negrito (igual às páginas de serviço) */
-.pg-hero .pg-h1{font-weight:400!important}.pg-hero .pg-h1 b{font-weight:700}
 
-/* redes sociais no rodapé, discretas */
-.ft-redes{display:flex;align-items:center;gap:6px}
-.ft-redes a{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:4px;color:rgba(220,228,239,.55);transition:color .2s,background .2s}
-.ft-redes a:hover{color:#CDB896;background:rgba(255,255,255,.05)}
-.ft-redes a:focus-visible{outline:2px solid #CDB896;outline-offset:2px}
-.au-rod .ft-redes a{color:currentColor;opacity:.6}.au-rod .ft-redes a:hover{opacity:1;background:transparent}
-</style>
 <script type="application/json" id="cf-tamanhos">{}</script>
 <script>(function(){
 /* Editar tamanhos (só no servidor local): clique num bloco ou num texto e arraste um dos quadradinhos dos cantos.
