@@ -1,0 +1,15 @@
+/
+  Link: </llms.txt>; rel="describedby"; type="text/markdown"
+  Link: </sitemap.xml>; rel="sitemap"; type="application/xml"
+
+/robots.txt
+  Content-Type: text/plain; charset=utf-8
+
+/llms.txt
+  Content-Type: text/markdown; charset=utf-8
+
+/img/*
+  Cache-Control: public, max-age=2592000
+
+/ashley/img/*
+  Cache-Control: public, max-age=2592000

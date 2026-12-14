@@ -1,0 +1,19 @@
+# BoFu
+
+> A BoFu estrutura o funil de marketing e vendas de empresas B2B de tecnologia: raio-x, estruturação e automações com IA, com o Funil OS para gerir tudo. A BoFu implementa, não só recomenda.
+
+A BoFu é a consultoria de Ashley Paes. O time do cliente continua no CRM que já usa; a BoFu define com marketing e vendas o que é lead qualificado, monta o lead scoring, combina o SLA entre as áreas e deixa a estrutura rodando no CRM. O Funil OS é a plataforma de gestão da BoFu, uma camada por cima do CRM.
+
+## Serviços
+
+- [Raio-x do funil](https://bofu.com.br/produto-diagnostico): em 2 semanas, a BoFu mostra onde o funil B2B trava e entrega um plano de ação priorizado.
+- [Estruturação do funil](https://bofu.com.br/produto-estruturacao): critério de lead qualificado, lead scoring, SLA entre marketing e vendas e a estrutura do funil no CRM, em 35 dias.
+- [Funil autônomo com IA](https://bofu.com.br/produto-automatizacao): raio-x, estruturação e 3 automações com escopo fechado ligadas à receita, em cerca de 9 semanas.
+- [Preços](https://bofu.com.br/comparar-servicos): os três serviços lado a lado, com o que está incluído, prazo e investimento.
+
+## Mais
+
+- [Funil OS](https://bofu.com.br/funil-os): plano de ação, regras do funil, resultados contra o marco zero e automações, num lugar só.
+- [BoFu Automatiza](https://bofu.com.br/bofu-automatiza): automação, integração de sistemas e agentes de IA para outras áreas da operação, com diagnóstico de 3 minutos.
+- [Ashley Paes](https://bofu.com.br/ashley/): trajetória e resultados em marketing e vendas B2B.
+- [Contato](https://bofu.com.br/contato): formulário para falar com a BoFu.
