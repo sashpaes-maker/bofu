@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashley Paes · Resultados em marketing e vendas B2B</title>
+<meta name="description" content="Mais de 7 anos estruturando funis de marketing e vendas em empresas B2B de tecnologia. Cases com resultados reais em receita, conversão e eficiência de pipeline.">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<meta property="og:title" content="Ashley Paes · Resultados em marketing e vendas B2B">
+<meta property="og:image" content="https://bofu-consultoria.pages.dev/img/bofu-compartilhar.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --azul:#081120; --azul-2:#0F1B30; --azul-3:#16233A;
+  --bege:#CDB896; --bege-clara:#E2D2B6; --bege-escura:#7D6849;
+  --ouro:#E3B04B; --ouro-h:#D69F35;
+  --fundo:#F8F9FB; --branco:#FFFFFF; --linha:#E2E6EC; --faixa:#EEF1F5; --gelo:#DCE4EF;
+  --tinta:#18202E; --cinza:#4F5A6B; --verde:#3F8A5C; --verde-claro:#7ED3A0;
+  --r-peq:4px; --r-bloco:10px;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--fundo);color:var(--tinta);font:16px/1.6 'Instrument Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.rot{font:500 11px/1.2 'DM Mono',ui-monospace,monospace;text-transform:uppercase;letter-spacing:.1em}
+.rot::before{content:"";display:inline-block;width:6px;height:6px;background:var(--bege);margin-right:8px;vertical-align:1px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.015em}
+h1 b,h2 b,h3 b{font-weight:700}
+
+/* seletor da marca */
+.sel{position:relative;display:inline-block;padding:0 .16em;border:1px solid var(--bege)}
+.sel::before,.sel::after,.sel i::before,.sel i::after{content:"";position:absolute;width:7px;height:7px;background:var(--bege)}
+.sel::before{left:-4px;top:-4px}.sel::after{right:-4px;top:-4px}
+.sel i::before{left:-4px;bottom:-4px}.sel i::after{right:-4px;bottom:-4px}
+
+/* topo */
+.topo{position:relative;overflow:hidden;background:var(--azul);color:var(--fundo);padding:88px 0 96px;
+  background-image:linear-gradient(rgba(220,228,239,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(220,228,239,.07) 1px,transparent 1px);background-size:36px 36px}
+.topo::before,.topo::after{content:"";position:absolute;border-radius:50%;filter:blur(90px);pointer-events:none}
+.topo::before{width:520px;height:520px;right:-120px;top:-180px;background:rgba(205,184,150,.18)}
+.topo::after{width:420px;height:420px;left:-160px;bottom:-220px;background:rgba(205,184,150,.10)}
+.topo .wrap{position:relative;display:grid;grid-template-columns:1.35fr .65fr;gap:64px;align-items:center}
+.topo .rot{color:var(--bege)}
+.topo h1{font-size:clamp(40px,6vw,68px);line-height:1.02;margin:18px 0 14px;font-weight:700}
+.frase{font-size:clamp(22px,2.6vw,30px);line-height:1.2;margin:0 0 24px;color:var(--fundo)}
+.frase .sel{margin-top:6px}
+.topo p.txt{color:var(--gelo);font-size:17px;margin:0 0 14px;max-width:60ch}
+.topo p.txt b{color:var(--fundo);font-weight:600}
+.selos{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.selos span{font:500 11px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.06em;color:var(--gelo);border:1px solid rgba(220,228,239,.22);border-radius:var(--r-peq);padding:6px 10px}
+
+.cartao{background:rgba(255,255,255,.05);border:1px solid rgba(220,228,239,.16);border-radius:var(--r-bloco);padding:14px 14px 20px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.cartao .foto{position:relative;margin:4px 4px 18px}
+.cartao img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%;border:1px solid var(--bege)}
+.cartao .foto::before,.cartao .foto::after,.cartao .foto i::before,.cartao .foto i::after{content:"";position:absolute;width:8px;height:8px;background:var(--bege);z-index:1}
+.cartao .foto::before{left:-4px;top:-4px}.cartao .foto::after{right:-4px;top:-4px}
+.cartao .foto i::before{left:-4px;bottom:-4px}.cartao .foto i::after{right:-4px;bottom:-4px}
+.cartao .nome{font-weight:700;font-size:19px}
+.cartao .cargo{color:var(--bege);font-size:14px;margin:2px 0 16px}
+.links{display:flex;flex-direction:column;gap:8px}
+.bt{display:flex;align-items:center;justify-content:center;gap:10px;height:44px;padding:0 16px;border-radius:var(--r-peq);font-weight:600;font-size:15px;text-decoration:none;transition:background .2s,border-color .2s,color .2s}
+.bt svg{width:18px;height:18px;flex:none}
+.bt-ouro{background:var(--ouro);color:var(--azul)}
+.bt-ouro:hover{background:var(--ouro-h)}
+.bt-linha{border:1px solid rgba(205,184,150,.55);color:var(--fundo)}
+.bt-linha:hover{background:rgba(205,184,150,.12);border-color:var(--bege)}
+.bt:focus-visible{outline:2px solid var(--bege);outline-offset:3px}
+
+/* números de destaque */
+.destaques{background:var(--branco);border-bottom:1px solid var(--linha)}
+.destaques .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.dest{padding:30px 22px;border-left:1px solid var(--linha)}
+.dest:first-child{border-left:0}
+.dest b{display:block;font-size:34px;line-height:1.1;font-weight:700;color:var(--azul);letter-spacing:-.02em}
+.dest span{display:block;margin-top:6px;font-size:14px;color:var(--cinza);line-height:1.4}
+
+/* cases */
+.cases{padding:96px 0 72px}
+.cab{text-align:center;max-width:720px;margin:0 auto 36px}
+.cab .rot{color:var(--bege-escura)}
+.cab h2{font-size:clamp(30px,3.6vw,42px);line-height:1.12;margin:14px 0 12px;color:var(--azul)}
+.cab p{color:var(--cinza);margin:0}
+.abas{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:0 auto 32px;padding:6px;background:var(--faixa);border-radius:var(--r-bloco);width:max-content;max-width:100%}
+.aba{border:0;background:transparent;font:600 14px 'Instrument Sans',sans-serif;color:var(--cinza);padding:10px 16px;border-radius:var(--r-peq);cursor:pointer;transition:background .2s,color .2s}
+.aba small{display:block;font:500 10px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.06em;color:var(--bege-escura);margin-top:2px}
+.aba:hover{color:var(--azul)}
+.aba[aria-selected="true"]{background:var(--azul);color:var(--fundo)}
+.aba[aria-selected="true"] small{color:var(--bege)}
+.aba:focus-visible{outline:2px solid var(--bege);outline-offset:2px}
+
+.case{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:stretch}
+.case[hidden]{display:none}
+.caixa{background:var(--branco);border:1px solid var(--linha);border-radius:var(--r-bloco);padding:32px}
+.bloco + .bloco{margin-top:26px;padding-top:26px;border-top:1px solid var(--linha)}
+.bloco h3{font:500 11px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.1em;color:var(--bege-escura);margin-bottom:12px}
+.bloco h3::before{content:"";display:inline-block;width:6px;height:6px;background:var(--bege);margin-right:8px;vertical-align:1px}
+.bloco p{margin:0 0 12px;color:var(--tinta)}
+.bloco p:last-child{margin-bottom:0}
+.bloco ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.bloco li{position:relative;padding-left:22px}
+.bloco li::before{content:"";position:absolute;left:3px;top:.55em;width:9px;height:5px;border-left:2px solid var(--bege-escura);border-bottom:2px solid var(--bege-escura);transform:rotate(-45deg)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:22px}
+.tags span{font-size:12px;font-weight:600;color:var(--azul);background:var(--faixa);border-radius:var(--r-peq);padding:5px 9px}
+
+.painel{position:relative;overflow:hidden;background:var(--azul);color:var(--fundo);border-radius:var(--r-bloco);padding:32px;display:flex;flex-direction:column;
+  background-image:linear-gradient(rgba(220,228,239,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(220,228,239,.06) 1px,transparent 1px);background-size:36px 36px}
+.painel::after{content:"";position:absolute;width:320px;height:320px;right:-120px;bottom:-140px;border-radius:50%;background:rgba(205,184,150,.16);filter:blur(70px);pointer-events:none}
+.painel > *{position:relative}
+.painel .rot{color:var(--bege)}
+.barras{display:grid;gap:18px;margin-top:22px}
+.barra .lin{display:flex;justify-content:space-between;font-size:14px;margin-bottom:7px}
+.barra .lin b{font-weight:600}
+.barra .trilho{height:10px;background:rgba(255,255,255,.08);border-radius:2px;overflow:hidden}
+.barra .enche{height:100%;background:var(--bege-escura);border-radius:2px;width:0;transition:width 1s cubic-bezier(.2,.8,.2,1)}
+.barra.forte .enche{background:var(--bege)}
+.barra.forte .lin{color:var(--bege)}
+.metricas{display:grid;gap:10px;margin-top:22px}
+.metrica{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px;border:1px solid rgba(220,228,239,.14);border-radius:var(--r-peq);background:rgba(255,255,255,.03)}
+.metrica span{font-size:13px;color:var(--gelo)}
+.metrica b{display:block;font-size:20px;color:var(--fundo);font-weight:600}
+.metrica em{font-style:normal;font:500 14px 'DM Mono',monospace;color:var(--verde-claro);white-space:nowrap}
+.rodape-painel{margin-top:auto;padding-top:24px;border-top:1px solid rgba(220,228,239,.14);display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.rodape-painel .r2{text-align:right}
+.rodape-painel small{display:block;font:500 10px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.06em;color:var(--gelo);opacity:.8}
+.rodape-painel b{display:block;font-size:34px;line-height:1.1;font-weight:700;color:var(--bege);letter-spacing:-.02em;margin-top:6px}
+.rodape-painel p{margin:4px 0 0;font-size:12px;color:var(--gelo);opacity:.8;line-height:1.4}
+.painel .meta{margin-top:22px;padding:18px;border:1px solid rgba(220,228,239,.14);border-radius:var(--r-peq);background:rgba(255,255,255,.03)}
+.painel .meta .lin{display:flex;justify-content:space-between;align-items:baseline}
+.painel .meta .lin b{font-size:28px;color:var(--bege)}
+.painel .meta p{margin:10px 0 0;font-size:13px;color:var(--gelo)}
+.grande{margin-top:22px}
+.grande b{font-size:48px;line-height:1;font-weight:700;color:var(--bege);letter-spacing:-.03em}
+.grande span{display:block;margin-top:6px;font-size:14px;color:var(--gelo)}
+
+/* além dos números */
+.pessoas{background:var(--branco);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);padding:88px 0}
+.pessoas .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+.pessoas .rot{color:var(--bege-escura)}
+.pessoas h2{font-size:clamp(28px,3.4vw,40px);line-height:1.12;margin-top:14px;color:var(--azul)}
+.pessoas p{margin:0 0 16px;color:var(--cinza);font-size:17px}
+.principios{display:grid;gap:12px;margin-top:8px}
+.principio{display:flex;gap:16px;padding:18px 20px;border:1px solid var(--linha);border-radius:var(--r-bloco);background:var(--fundo)}
+.principio .n{font:500 12px 'DM Mono',monospace;color:var(--bege-escura);padding-top:3px}
+.principio b{display:block;color:var(--azul);font-size:16px;margin-bottom:2px}
+.principio span{color:var(--cinza);font-size:15px}
+
+/* final */
+.final{background:var(--azul);color:var(--fundo);padding:88px 0;text-align:center;
+  background-image:linear-gradient(rgba(220,228,239,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(220,228,239,.07) 1px,transparent 1px);background-size:36px 36px}
+.final h2{font-size:clamp(30px,4vw,46px);line-height:1.1;max-width:760px;margin:0 auto 14px}
+.final p{color:var(--gelo);max-width:600px;margin:0 auto 30px;font-size:17px}
+.final .links{flex-direction:row;justify-content:center;flex-wrap:wrap;gap:10px}
+.final .bt{min-width:220px}
+footer{background:#040A14;color:rgba(220,228,239,.6);font-size:13px;text-align:center;padding:22px 16px}
+
+@media (max-width:900px){
+  .topo{padding:64px 0 72px}
+  .topo .wrap{grid-template-columns:1fr;gap:40px}
+  .cartao{max-width:360px}
+  .destaques .wrap{grid-template-columns:1fr 1fr}
+  .dest:nth-child(3){border-left:0}
+  .dest{border-top:1px solid var(--linha)}
+  .dest:nth-child(-n+2){border-top:0}
+  .case{grid-template-columns:1fr}
+  .pessoas .wrap{grid-template-columns:1fr;gap:28px}
+}
+@media (max-width:560px){
+  .wrap{padding:0 16px}
+  .caixa,.painel{padding:24px 20px}
+  .abas{width:100%;display:grid;grid-template-columns:1fr 1fr}
+  .aba{padding:10px 8px;font-size:13px}
+  .dest{padding:22px 14px}
+  .dest b{font-size:28px}
+  .rodape-painel b{font-size:28px}
+  .cases{padding:72px 0 56px}
+  .final .bt{width:100%}
+}
+@media (prefers-reduced-motion:reduce){.barra .enche{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <div>
+      <p class="rot">7+ anos em growth, marketing e vendas B2B</p>
+      <h1>Ashley Paes</h1>
+      <p class="frase">O funil funciona. Ele só precisa de <span class="sel"><i></i><b>estrutura.</b></span></p>
+      <p class="txt">Pego funis bagunçados e transformo em algo que o time entende e consegue tocar. Defino com marketing e vendas o que é <b>lead qualificado</b>, monto o <b>lead scoring</b>, combino o <b>SLA entre as áreas</b>, deixo o funil rodando no CRM e uso IA para tirar o trabalho repetitivo do caminho.</p>
+      <p class="txt">E eu implemento, não só recomendo. Os números abaixo são de projetos que eu toquei de ponta a ponta.</p>
+      <div class="selos"><span>Funil e CRM</span><span>Lead scoring e SLA</span><span>Inbound e outbound</span><span>Automação com IA</span><span>Liderança de times</span></div>
+    </div>
+    <aside class="cartao" aria-label="Contato">
+      <div class="foto"><i></i><img src="img/ashley.jpg" alt="Ashley Paes" width="560" height="560"></div>
+      <div class="nome">Ashley Paes</div>
+      <div class="cargo">Marketing e vendas B2B</div>
+      <div class="links">
+        <a class="bt bt-ouro" href="https://www.linkedin.com/in/ashley-paes/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm7 0h3.8v1.5h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4v-11Z"/></svg>
+          Falar comigo no LinkedIn</a>
+        <a class="bt bt-linha" href="/">
+          <svg viewBox="0 0 24 20" aria-hidden="true"><rect x="0" y="0" width="24" height="5" rx="1" fill="currentColor"/><rect x="4" y="7.5" width="16" height="5" rx="1" fill="currentColor"/><rect x="8" y="15" width="8" height="5" rx="1" fill="#CDB896"/></svg>
+          Conhecer a BoFu</a>
+      </div>
+    </aside>
+  </div>
+</header>
+
+<section class="destaques" aria-label="Resultados em destaque">
+  <div class="wrap">
+    <div class="dest"><b>+649%</b><span>na receita vinda do inbound</span></div>
+    <div class="dest"><b>27% → 67%</b><span>participação do inbound na receita total</span></div>
+    <div class="dest"><b>1/2</b><span>do pipeline vindo do marketing, numa área criada do zero</span></div>
+    <div class="dest"><b>+429%</b><span>na geração de oportunidades comerciais</span></div>
+  </div>
+</section>
+
+<main class="cases" id="cases">
+  <div class="wrap">
+    <div class="cab">
+      <p class="rot">Cases</p>
+      <h2>Do lead perdido à <b>receita no caixa.</b></h2>
+      <p>O que eu encontrei, o que eu fiz e o que mudou nos números. Escolha um case.</p>
+    </div>
+
+    <div class="abas" role="tablist" aria-label="Cases">
+      <button class="aba" role="tab" id="t1" aria-controls="c1" aria-selected="true">Marketing como canal de vendas<small>Área do zero</small></button>
+      <button class="aba" role="tab" id="t2" aria-controls="c2" aria-selected="false" tabindex="-1">Estratégia inbound B2B<small>Receita</small></button>
+      <button class="aba" role="tab" id="t3" aria-controls="c3" aria-selected="false" tabindex="-1">Eficiência de funil e SDR<small>Conversão</small></button>
+      <button class="aba" role="tab" id="t4" aria-controls="c4" aria-selected="false" tabindex="-1">Geração de oportunidades<small>Turnaround</small></button>
+    </div>
+
+    <!-- Case 1: Leadfy -->
+    <section class="case" id="c1" role="tabpanel" aria-labelledby="t1">
+      <div class="caixa">
+        <div class="bloco">
+          <h3>O desafio</h3>
+          <p>Na Leadfy, a área de marketing não existia. A meta era frequência de conteúdo, não venda. A mídia paga estava espalhada em vários canais, o site era lento e a empresa não aparecia no topo do Google nem para o nome da própria categoria.</p>
+        </div>
+        <div class="bloco">
+          <h3>O que eu fiz</h3>
+          <ul>
+            <li>Estruturei a área do zero e coloquei meta comercial no marketing pela primeira vez.</li>
+            <li>Redefini o cliente ideal em perfis e reconstruí canais, conteúdo e cadências a partir dele.</li>
+            <li>Implantei lead scoring e um funil com SLA de passagem entre marketing e vendas.</li>
+            <li>Enxuguei a mídia paga, concentrando o investimento em busca de fundo de funil.</li>
+            <li>Criei canais de relacionamento com a base: newsletter mensal, podcast e uma comunidade exclusiva para os diretores dos principais clientes.</li>
+            <li>Montei uma plataforma de governança do marketing e mais de 10 agentes de IA que automatizaram produção de conteúdo, atas, relatórios e rotinas de outras áreas.</li>
+          </ul>
+        </div>
+        <div class="tags"><span>Estruturação de área</span><span>ICP</span><span>Lead scoring</span><span>SLA</span><span>SEO</span><span>Agentes de IA</span></div>
+      </div>
+      <div class="painel">
+        <p class="rot">O que mudou</p>
+        <div class="metricas">
+          <div class="metrica"><div><span>Pipeline depois da reunião validada</span><b>Metade vindo do marketing</b></div></div>
+          <div class="metrica"><div><span>Receita gerada pelo marketing</span><b>Crescimento ano a ano</b></div><em>+25,8%</em></div>
+          <div class="metrica"><div><span>Google para o termo da categoria</span><b>1º lugar</b></div><em>antes 5º</em></div>
+          <div class="metrica"><div><span>Velocidade do site no celular (PageSpeed)</span><b>39 → 99</b></div><em>+154%</em></div>
+        </div>
+        <div class="rodape-painel">
+          <div><small>Agentes de IA</small><b>10+</b><p>automatizando o operacional do time</p></div>
+          <div class="r2"><small>Time</small><b>3 pessoas</b><p>marketing que cresceu em entrega, não em gente</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case 2: Inbound B2B -->
+    <section class="case" id="c2" role="tabpanel" aria-labelledby="t2" hidden>
+      <div class="caixa">
+        <div class="bloco">
+          <h3>O desafio</h3>
+          <p>Muitos leads, pouca venda. A maior parte dos leads ficava parada num limbo, sem reforço de marca nem comunicação para engajar, e <b>mais de 99% dos MQLs se perdiam</b> no caminho da qualificação. Os fechamentos dependiam quase só do relacionamento dos sócios.</p>
+        </div>
+        <div class="bloco">
+          <h3>O que eu fiz</h3>
+          <ul>
+            <li>Mapeei e revi a jornada inteira do lead: atração, aquisição, nutrição e qualificação.</li>
+            <li>Implantei lead scoring com dados de perfil e de interação, o que aumentou em <b>150%</b> a conversão de MQL para SQL.</li>
+            <li>Adotei o funil em Y para juntar inbound e outbound no mesmo processo.</li>
+            <li>Integrei marketing e pré-vendas com regras de passagem claras.</li>
+          </ul>
+        </div>
+        <div class="tags"><span>Revisão de jornada</span><span>Lead scoring</span><span>Funil em Y</span><span>Marketing + SDR</span></div>
+      </div>
+      <div class="painel">
+        <p class="rot">Participação do inbound na receita total</p>
+        <div class="barras">
+          <div class="barra"><div class="lin"><b>2022</b><span>26%</span></div><div class="trilho"><div class="enche" data-v="26"></div></div></div>
+          <div class="barra"><div class="lin"><b>2023</b><span>27%</span></div><div class="trilho"><div class="enche" data-v="27"></div></div></div>
+          <div class="barra forte"><div class="lin"><b>2024</b><span>67%</span></div><div class="trilho"><div class="enche" data-v="67"></div></div></div>
+        </div>
+        <div class="rodape-painel">
+          <div><small>Receita vinda do inbound</small><b>+649%</b></div>
+          <div class="r2"><small>Perda de MQLs</small><b>-30%</b></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case 3: Funil e SDR -->
+    <section class="case" id="c3" role="tabpanel" aria-labelledby="t3" hidden>
+      <div class="caixa">
+        <div class="bloco">
+          <h3>O desafio</h3>
+          <p>Em agosto de 2024, a conversão de MQL para SQL estava parada em <b>27,78%</b>, abaixo da faixa de referência do mercado B2B para leads inbound, de 40% a 70% (Forrester). O gargalo estava na prospecção: a maioria dos MQLs se perdia por "não conseguiu contato" e "lead inválido".</p>
+        </div>
+        <div class="bloco">
+          <h3>O que eu fiz</h3>
+          <ul>
+            <li>Coloquei ligação obrigatória na cadência de SDR.</li>
+            <li>Reduzi o tempo até o primeiro contato com o lead inbound.</li>
+            <li>Personalizei o primeiro contato, combinando ligação e WhatsApp.</li>
+            <li>Bloqueei e-mails gratuitos no formulário para barrar lead inválido na entrada.</li>
+            <li>Revi as campanhas de mídia paga: abordagem, textos, criativos e segmentação.</li>
+          </ul>
+        </div>
+        <div class="tags"><span>Cadência de SDR</span><span>Tempo de resposta</span><span>Qualidade do lead</span><span>Mídia paga</span></div>
+      </div>
+      <div class="painel">
+        <p class="rot">Tempo entre etapas do pipeline</p>
+        <div class="metricas">
+          <div class="metrica"><div><span>Pesquisa do MQL (new business)</span><b>9,8 horas em média</b></div><em>-61%</em></div>
+          <div class="metrica"><div><span>Tempo em prospecção</span><b>2,9 dias em média</b></div><em>-80%</em></div>
+          <div class="metrica"><div><span>Tempo em qualificação</span><b>3,3 dias em média</b></div><em>-26%</em></div>
+        </div>
+        <div class="rodape-painel">
+          <div><small>Conversão MQL → SQL</small><b>27% → 64%</b><p>em 3 meses de ajuste do funil</p></div>
+          <div class="r2"><small>Perdas em prospecção</small><b>-59%</b></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case 4: Oportunidades -->
+    <section class="case" id="c4" role="tabpanel" aria-labelledby="t4" hidden>
+      <div class="caixa">
+        <div class="bloco">
+          <h3>O desafio</h3>
+          <p>Em julho de 2024, o volume de oportunidades estava abaixo do que o time de vendas precisava. Os gargalos estavam no tráfego orgânico e nas conversões do meio do funil. Tomei a decisão de <b>desligar a maior fonte de MQLs desqualificados</b> e reconstruir os fluxos do zero, mesmo sabendo que o volume cairia no começo.</p>
+        </div>
+        <div class="bloco">
+          <h3>O que eu fiz</h3>
+          <ul>
+            <li>Reestruturei as campanhas pagas de fundo de funil.</li>
+            <li>Criei um novo plano de palavras-chave, eliminando a disputa entre os próprios termos.</li>
+            <li>Tripliquei a produção de posts no blog.</li>
+            <li>Revi landing pages, pontos de conversão e formulários.</li>
+            <li>Defini metas diárias de cadência para prospecção inbound e outbound.</li>
+          </ul>
+        </div>
+        <div class="tags"><span>Turnaround</span><span>SEO</span><span>Mídia paga</span><span>Conversão</span></div>
+      </div>
+      <div class="painel">
+        <p class="rot">Meta: +85% em 5 meses</p>
+        <div class="meta">
+          <div class="lin"><span>Meta alcançada</span><b>102%</b></div>
+          <div class="trilho" style="height:10px;background:rgba(255,255,255,.08);border-radius:2px;margin-top:10px;overflow:hidden"><div style="height:100%;width:100%;background:var(--bege)"></div></div>
+          <p>Mesmo depois de desligar o canal que trazia mais volume, e menos qualidade.</p>
+        </div>
+        <div class="grande"><b>+429%</b><span>na geração de oportunidades comerciais</span></div>
+        <div class="rodape-painel">
+          <div><small>No ano</small><b style="font-size:22px">Melhor mês</b><p>em volume de oportunidades geradas</p></div>
+          <div class="r2"><small>Qualidade</small><b style="font-size:22px">Mais fit</b><p>com o cliente ideal chegando ao time</p></div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<section class="pessoas" aria-labelledby="pessoas-h">
+  <div class="wrap">
+    <div>
+      <p class="rot">Além dos números</p>
+      <h2 id="pessoas-h">O resultado de que eu mais me orgulho <b>não aparece no relatório.</b></h2>
+    </div>
+    <div>
+      <p>Eu amo desenvolver pessoas. Já coordenei times de marketing e de pré-vendas, e ver alguém do time crescer, ganhar autonomia e passar a tocar sozinho o que antes dependia de mim é o que me faz brilhar o olho.</p>
+      <div class="principios">
+        <div class="principio"><span class="n">01</span><div><b>Processo antes de IA</b><span>IA só funciona quando o processo vem antes. Automatizar bagunça só faz a bagunça andar mais rápido.</span></div></div>
+        <div class="principio"><span class="n">02</span><div><b>Gente entende o porquê</b><span>Processo só funciona quando as pessoas entendem o porquê dele. Por isso eu documento, treino e acompanho.</span></div></div>
+        <div class="principio"><span class="n">03</span><div><b>Marketing responde por receita</b><span>Lead, clique e seguidor são meio. O que conta é oportunidade e venda.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>O seu funil precisa <b>de estrutura?</b></h2>
+    <p>Seja para liderar a área ou para estruturar o funil como projeto, vamos conversar.</p>
+    <div class="links">
+      <a class="bt bt-ouro" href="https://www.linkedin.com/in/ashley-paes/" target="_blank" rel="noopener">Falar comigo no LinkedIn</a>
+      <a class="bt bt-linha" href="/">Conhecer a BoFu</a>
+    </div>
+  </div>
+</section>
+
+<footer>Ashley Paes · Marketing e vendas B2B</footer>
+
+<script>
+(function () {
+  var abas = Array.prototype.slice.call(document.querySelectorAll('.aba'));
+  function enche(painel) {
+    painel.querySelectorAll('.enche[data-v]').forEach(function (e) { e.style.width = '0'; });
+    requestAnimationFrame(function () { requestAnimationFrame(function () {
+      painel.querySelectorAll('.enche[data-v]').forEach(function (e) { e.style.width = e.dataset.v + '%'; });
+    }); });
+  }
+  function mostra(aba, foca) {
+    abas.forEach(function (a) {
+      var ativa = a === aba;
+      a.setAttribute('aria-selected', String(ativa));
+      a.tabIndex = ativa ? 0 : -1;
+      document.getElementById(a.getAttribute('aria-controls')).hidden = !ativa;
+    });
+    enche(document.getElementById(aba.getAttribute('aria-controls')));
+    if (foca) aba.focus();
+  }
+  abas.forEach(function (a, i) {
+    a.addEventListener('click', function () { mostra(a); });
+    a.addEventListener('keydown', function (e) {
+      var j = e.key === 'ArrowRight' ? i + 1 : e.key === 'ArrowLeft' ? i - 1 : null;
+      if (j === null) return;
+      e.preventDefault();
+      mostra(abas[(j + abas.length) % abas.length], true);
+    });
+  });
+})();
+</script>
+</body>
+</html>
