@@ -47,7 +47,7 @@
     if (!document.getElementById('ck-css')) { var st = document.createElement('style'); st.id = 'ck-css'; st.textContent = css; document.head.appendChild(st); }
     var d = document.createElement('div');
     d.className = 'ck'; d.id = 'ck'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-live', 'polite'); d.setAttribute('aria-label', 'Aviso de cookies');
-    d.innerHTML = '<p><b>Cookies de análise.</b> A gente usa o Google Analytics para entender como o site é usado e melhorar o conteúdo. Ele só é ativado se você aceitar. <a href="/politica-de-privacidade">Saiba mais</a>.</p>'
+    d.innerHTML = '<p><b>Cookies de análise.</b> Usamos o Google Analytics para entender como o site é usado e melhorar o conteúdo. Ele só é ativado se você aceitar. <a href="/politica-de-privacidade">Saiba mais</a>.</p>'
       + '<div class="ck-bts"><button type="button" class="ck-ok">Aceitar</button><button type="button" class="ck-nao">Recusar</button></div>';
     d.querySelector('.ck-ok').onclick = function () { gravar('aceito'); d.remove(); carregarGA(); };
     d.querySelector('.ck-nao').onclick = function () { gravar('recusado'); d.remove(); apagarCookiesGA(); };
