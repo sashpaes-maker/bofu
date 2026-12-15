@@ -12,7 +12,7 @@ O funil funciona. Ele só precisa de **estrutura.**
 
 Transformo funis bagunçados em algo que o time entende e consegue tocar. Defino com marketing e vendas o que é **lead qualificado** , monto o **lead scoring** , combino o **SLA entre as áreas** , deixo o funil rodando no CRM e uso IA para potencializar os resultados e entregas do cliente.
 
-E eu implemento, não só recomendo. Os números abaixo são de projetos que eu toquei de ponta a ponta.
+Os números abaixo são de projetos que eu toquei de ponta a ponta.
 
 Funil e CRM
 
@@ -29,8 +29,6 @@ Ashley Paes
 Marketing e vendas B2B
 
 Falar comigo no LinkedIn
-
-Conhecer a BoFu
 
 +649%
 
@@ -143,5 +141,3 @@ Lead, clique e seguidor são meio. O que conta é oportunidade e venda.
 Seja para liderar a área ou para estruturar o funil como projeto, vamos conversar.
 
 Falar comigo no LinkedIn
-
-Conhecer a BoFu
