@@ -1,5 +1,5 @@
 {
   "version": 1,
-  "include": ["/", "/index.html", "/produto-*", "/comparar-servicos*", "/funil-os*", "/contato*", "/bofu-automatiza*", "/ashley", "/ashley/", "/ashley/index.html"],
+  "include": ["/", "/index.html", "/produto-*", "/comparar-servicos*", "/funil-os*", "/contato*", "/bofu-automatiza*", "/ashley", "/ashley/", "/ashley/index.html", "/politica-de-privacidade*"],
   "exclude": []
 }

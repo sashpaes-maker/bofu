@@ -34,7 +34,7 @@
   }
 
   var css = '.ck{position:fixed;z-index:9999;left:16px;right:16px;bottom:16px;max-width:440px;margin-left:auto;background:#081120;color:#DCE4EF;border:1px solid rgba(205,184,150,.45);border-radius:10px;padding:16px 18px;box-shadow:0 18px 40px rgba(5,11,22,.35);font:400 14px/1.5 "Instrument Sans",Arial,sans-serif}'
-    + '.ck p{margin:0 0 12px}.ck b{color:#F8F9FB;font-weight:600}'
+    + '.ck p{margin:0 0 12px}.ck a{color:#E2D2B6}.ck b{color:#F8F9FB;font-weight:600}'
     + '.ck-bts{display:flex;gap:8px;flex-wrap:wrap}'
     + '.ck button{font:600 14px "Instrument Sans",Arial,sans-serif;border-radius:4px;padding:9px 16px;cursor:pointer;border:1px solid #CDB896}'
     + '.ck .ck-ok{background:#CDB896;color:#081120}.ck .ck-ok:hover{background:#E2D2B6}'
@@ -47,7 +47,7 @@
     if (!document.getElementById('ck-css')) { var st = document.createElement('style'); st.id = 'ck-css'; st.textContent = css; document.head.appendChild(st); }
     var d = document.createElement('div');
     d.className = 'ck'; d.id = 'ck'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-live', 'polite'); d.setAttribute('aria-label', 'Aviso de cookies');
-    d.innerHTML = '<p><b>Cookies de análise.</b> A gente usa o Google Analytics para entender como o site é usado e melhorar o conteúdo. Ele só é ativado se você aceitar.</p>'
+    d.innerHTML = '<p><b>Cookies de análise.</b> A gente usa o Google Analytics para entender como o site é usado e melhorar o conteúdo. Ele só é ativado se você aceitar. <a href="/politica-de-privacidade">Saiba mais</a>.</p>'
       + '<div class="ck-bts"><button type="button" class="ck-ok">Aceitar</button><button type="button" class="ck-nao">Recusar</button></div>';
     d.querySelector('.ck-ok').onclick = function () { gravar('aceito'); d.remove(); carregarGA(); };
     d.querySelector('.ck-nao').onclick = function () { gravar('recusado'); d.remove(); apagarCookiesGA(); };
@@ -59,7 +59,8 @@
     if (!f || f.querySelector('.ck-pref')) return;
     var b = document.createElement('button'); b.type = 'button'; b.className = 'ck-pref'; b.textContent = 'Preferências de cookies';
     b.onclick = aviso;
-    var p = document.createElement('p'); p.style.cssText = 'margin:10px 0 0;font-size:13px;text-align:center'; p.appendChild(b);
+    var p = document.createElement('p'); p.style.cssText = 'margin:10px 0 0;font-size:13px;text-align:center'; var a = document.createElement('a'); a.href = '/politica-de-privacidade'; a.textContent = 'Política de privacidade'; a.className = 'ck-pref';
+    p.appendChild(a); p.appendChild(document.createTextNode(' · ')); p.appendChild(b);
     f.appendChild(p);
     if (!document.getElementById('ck-css')) { var st = document.createElement('style'); st.id = 'ck-css'; st.textContent = css; document.head.appendChild(st); }
   }

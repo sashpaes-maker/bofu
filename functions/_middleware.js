@@ -11,6 +11,7 @@ const PAGINAS = {
   '/contato': 'contato',
   '/bofu-automatiza': 'bofu-automatiza',
   '/ashley': 'ashley',
+  '/politica-de-privacidade': 'politica-de-privacidade',
 };
 
 function pagina(pathname) {
