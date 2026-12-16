@@ -3,6 +3,7 @@
 <head>
 <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
 <meta charset="utf-8">
+<script src="/js/origem.js?v=bded3326" async></script>
 <meta property="og:url" content="https://bofu.com.br/contato">
 <link rel="canonical" href="https://bofu.com.br/contato">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -1347,7 +1348,7 @@ var C={
 var wf=document.getElementById('ct-wpp');
 if(wf){var wi=document.getElementById('w-email');
  wf.addEventListener('submit',function(e){e.preventDefault();var v=wi.value.trim(),m=C['f-email'](v);marca('w-email',m);if(m){wi.focus();return}
-  var d={email:v.toLowerCase(),origem:'whatsapp',pagina:document.referrer||''};['utm_source','utm_medium','utm_campaign'].forEach(function(k){if(q.get(k))d[k]=q.get(k)});
+  var d={email:v.toLowerCase(),origem:'whatsapp',pagina:document.referrer||''};var og=window.bofuOrigem?window.bofuOrigem():{};Object.keys(og).forEach(function(k){if(og[k]&&!d[k])d[k]=og[k]});['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){if(!d[k]&&q.get(k))d[k]=q.get(k)});
   var t='Olá! Vim pelo site da BoFu e quero conversar sobre o funil da minha empresa.';
   var url='https://wa.me/'+['55','11','948005810'].join('')+'?text='+encodeURIComponent(t);
   var w=window.open('','_blank');if(w){try{w.opener=null;w.document.title='Abrindo o WhatsApp...';w.document.body.innerHTML='<p style="font:16px system-ui;padding:24px">Abrindo o WhatsApp...</p>'}catch(x){}}
@@ -1377,7 +1378,7 @@ f.addEventListener('submit',function(e){e.preventDefault();
  if(f.elements._gotcha&&f.elements._gotcha.value){ok.hidden=false;f.reset();return}
  var dados={};new FormData(f).forEach(function(v,k){if(k!=='_gotcha')dados[k]=typeof v==='string'?v.trim():v});
  dados.telefone=mascara(dados.telefone);dados.email=String(dados.email).toLowerCase();dados.empresa=limpaSite(dados.empresa);
- dados.origem=origem||'site';['utm_source','utm_medium','utm_campaign'].forEach(function(k){if(q.get(k))dados[k]=q.get(k)});
+ dados.origem=origem||'site';var og=window.bofuOrigem?window.bofuOrigem():{};Object.keys(og).forEach(function(k){if(og[k]&&!dados[k])dados[k]=og[k]});['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){if(!dados[k]&&q.get(k))dados[k]=q.get(k)});
  dados.pagina=document.referrer||'';
  if(!ENVIO){fa.textContent='O formulário ainda não tem destino configurado.';fa.hidden=false;return}
  bt.disabled=true;bt.textContent='Enviando...';
