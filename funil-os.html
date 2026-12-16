@@ -1872,6 +1872,6 @@ window.addEventListener('resize',poe);window.addEventListener('load',poe);setTim
 })();</script>
 <style id="pausa-fora">.fora,.fora *{animation-play-state:paused!important}</style>
 <script id="pausa-fora-js">(function(){/* pausa as animações das seções fora da tela (economiza processamento; o visual não muda) */if(!("IntersectionObserver" in window))return;var io=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle("fora",!e.isIntersecting)})},{rootMargin:"200px 0px"});[].forEach.call(document.querySelectorAll("body > section, main > section, body > footer"),function(s){io.observe(s)})})();</script>
-<script src="/js/cookies.js" defer></script>
+<script src="/js/cookies.js?v=06246b5a" defer></script>
 </body>
 </html>
