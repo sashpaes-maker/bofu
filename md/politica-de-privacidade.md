@@ -4,7 +4,7 @@ description: Política de privacidade da BoFu: quais dados são coletados, para 
 url: https://bofu.com.br/politica-de-privacidade
 ---
 
-Atualizada em 15 de dezembro de 2026
+Atualizada em 26 de dezembro de 2026
 
 # Política de **privacidade.**
 
@@ -14,7 +14,7 @@ A BoFu leva a sério os dados de quem visita este site e de quem conversa com a 
 
 ## Quem é responsável pelos seus dados
 
-A responsável é a **Ashley P. da Silva Publicidade LTDA** (Ashley Paes), CNPJ **42.374.057/0001-09** , com sede em Maringá, PR, que atua com a marca **BoFu** . Para qualquer assunto sobre os seus dados, escreva para **[ashley.paes@bofu.com.br](mailto:ashley.paes@bofu.com.br)** .
+A responsável é a **BoFu Consultoria em Marketing LTDA** (BoFu), CNPJ **70.897.982/0001-41** , com sede em Maringá, PR. Para qualquer assunto sobre os seus dados, escreva para **[ashley.paes@bofu.com.br](mailto:ashley.paes@bofu.com.br)** .
 
 ## Quais dados a BoFu coleta e para quê
 
